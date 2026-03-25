@@ -1,0 +1,391 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>52/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Mar 16 20:42:16 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>1167 seconds (1167915 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyCartPageShowsEducationDisclaimer()'><b>verifyCartPageShowsEducationDisclaimer</b><br>Test class: TestCases.FindBugsTest</td>
+<td><div><pre>java.lang.AssertionError: Cart page should show disclaimer: &apos;this site is for education purposes only&apos; expected [true] but found [false]
+	at TestCases.FindBugsTest.verifyCartPageShowsEducationDisclaimer(FindBugsTest.java:240)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 30 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1835529707", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1835529707'><pre>java.lang.AssertionError: Cart page should show disclaimer: &apos;this site is for education purposes only&apos; expected [true] but found [false]
+	at org.testng.Assert.fail(Assert.java:111)
+	at org.testng.Assert.failNotEquals(Assert.java:1590)
+	at org.testng.Assert.assertTrue(Assert.java:57)
+	at TestCases.FindBugsTest.verifyCartPageShowsEducationDisclaimer(FindBugsTest.java:240)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+</pre></div></td>
+<td>20</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyProductGridDisplaysEighteenProducts()'><b>verifyProductGridDisplaysEighteenProducts</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>12</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyIssueTypeSectionPresent()'><b>verifyIssueTypeSectionPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>34</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyTypesOfBugsPageLoads()'><b>verifyTypesOfBugsPageLoads</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>1</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyPageSubtitleTextOnTypesPage()'><b>verifyPageSubtitleTextOnTypesPage</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>1</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyUTestLogoDisplayedOnTypesPage()'><b>verifyUTestLogoDisplayedOnTypesPage</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>1</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifySortByPriceHighLowWorks()'><b>verifySortByPriceHighLowWorks</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>6</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyAllProductImagesLoad()'><b>verifyAllProductImagesLoad</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>7</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyBugCounterDisplayedOnTypesPage()'><b>verifyBugCounterDisplayedOnTypesPage</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>2</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.HomePageTest.testReportBugsLink()'><b>testReportBugsLink</b><br>Test class: TestCases.HomePageTest</td>
+<td></td>
+<td>32</td>
+<td>TestCases.HomePageTest@682b2fa</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyExpectedResultDropdownPresent()'><b>verifyExpectedResultDropdownPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>13</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyVisualCardDescriptionDisplayed()'><b>verifyVisualCardDescriptionDisplayed</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>2</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.ExamplesOfBugTest.verifyBugDetailDisplayedForSocialShare()'><b>verifyBugDetailDisplayedForSocialShare</b><br>Test class: TestCases.ExamplesOfBugTest</td>
+<td></td>
+<td>3</td>
+<td>TestCases.ExamplesOfBugTest@1ff4931d</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyAddToCartWorksForDnkYellowShoes()'><b>verifyAddToCartWorksForDnkYellowShoes</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>18</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.HomePageTest.testExamplesOfBugsLink()'><b>testExamplesOfBugsLink</b><br>Test class: TestCases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>TestCases.HomePageTest@682b2fa</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyLoginForPricingDisplayedForDarkBlueDenimJeans()'><b>verifyLoginForPricingDisplayedForDarkBlueDenimJeans</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>10</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyActionPerformedSectionPresent()'><b>verifyActionPerformedSectionPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>30</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyReportBugsPageLoads()'><b>verifyReportBugsPageLoads</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>12</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyFivePracticeBugFormsPresent()'><b>verifyFivePracticeBugFormsPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>43</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyAttachmentsSectionPresent()'><b>verifyAttachmentsSectionPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>33</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifySubmitButtonPresent()'><b>verifySubmitButtonPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>4</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyCheckoutNowNavigatesToCartPage()'><b>verifyCheckoutNowNavigatesToCartPage</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>21</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.ExamplesOfBugTest.verifyClickOutsideCardDoesNothing()'><b>verifyClickOutsideCardDoesNothing</b><br>Test class: TestCases.ExamplesOfBugTest</td>
+<td></td>
+<td>0</td>
+<td>TestCases.ExamplesOfBugTest@1ff4931d</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyIssueTitleDropdownPresent()'><b>verifyIssueTitleDropdownPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>69</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyFrequencySectionPresent()'><b>verifyFrequencySectionPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>37</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyBugTrackerPanelDisplayed()'><b>verifyBugTrackerPanelDisplayed</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>14</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifySortByTitleAZWorks()'><b>verifySortByTitleAZWorks</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>18</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyPrioritySectionPresent()'><b>verifyPrioritySectionPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>42</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyClickingProductNavigatesToDetailPage()'><b>verifyClickingProductNavigatesToDetailPage</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>10</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyNavigationLinksOnTypesPage()'><b>verifyNavigationLinksOnTypesPage</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>58</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyPerformanceCardDescriptionDisplayed()'><b>verifyPerformanceCardDescriptionDisplayed</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>2</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.HomePageTest.testFindBugsLink()'><b>testFindBugsLink</b><br>Test class: TestCases.HomePageTest</td>
+<td></td>
+<td>5</td>
+<td>TestCases.HomePageTest@682b2fa</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifySelectOptionsBtnAppearsForVariantProducts()'><b>verifySelectOptionsBtnAppearsForVariantProducts</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>3</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.HomePageTest.testTypesOfBugsLink()'><b>testTypesOfBugsLink</b><br>Test class: TestCases.HomePageTest</td>
+<td></td>
+<td>1</td>
+<td>TestCases.HomePageTest@682b2fa</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyContentCardDescriptionDisplayed()'><b>verifyContentCardDescriptionDisplayed</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>1</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyCrashCardDescriptionDisplayed()'><b>verifyCrashCardDescriptionDisplayed</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>1</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyBugCounterDisplayedOnFindBugsPage()'><b>verifyBugCounterDisplayedOnFindBugsPage</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>3</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyFindBugsPageLoads()'><b>verifyFindBugsPageLoads</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>4</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyBlueHoodieShowsDiscountPrice()'><b>verifyBlueHoodieShowsDiscountPrice</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>18</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.ExamplesOfBugTest.verifyWindowHandlingForMultipleCards()'><b>verifyWindowHandlingForMultipleCards</b><br>Test class: TestCases.ExamplesOfBugTest</td>
+<td></td>
+<td>9</td>
+<td>TestCases.ExamplesOfBugTest@1ff4931d</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyPageSubtitleDisplayed()'><b>verifyPageSubtitleDisplayed</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>7</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyTermsAndConditionsLinkInFooter()'><b>verifyTermsAndConditionsLinkInFooter</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>12</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyFunctionalCardDescriptionDisplayed()'><b>verifyFunctionalCardDescriptionDisplayed</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>2</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.FindBugsTest.verifyFindBugsPageUrlIsCorrect()'><b>verifyFindBugsPageUrlIsCorrect</b><br>Test class: TestCases.FindBugsTest</td>
+<td></td>
+<td>5</td>
+<td>TestCases.FindBugsTest@45c7e403</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyErrorMessageSectionPresent()'><b>verifyErrorMessageSectionPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>17</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ExamplesOfBugTest.verifyBugCardDetailsDisplayed()'><b>verifyBugCardDetailsDisplayed</b><br>Test class: TestCases.ExamplesOfBugTest</td>
+<td></td>
+<td>3</td>
+<td>TestCases.ExamplesOfBugTest@1ff4931d</td></tr>
+<tr>
+<td title='TestCases.ExamplesOfBugTest.verifyExamplesSectionDisplayed()'><b>verifyExamplesSectionDisplayed</b><br>Test class: TestCases.ExamplesOfBugTest</td>
+<td></td>
+<td>0</td>
+<td>TestCases.ExamplesOfBugTest@1ff4931d</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyPrivacyPolicyLinkInFooter()'><b>verifyPrivacyPolicyLinkInFooter</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>12</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+<tr>
+<td title='TestCases.ExamplesOfBugTest.verifyExampleTileOpensCorrectPage()'><b>verifyExampleTileOpensCorrectPage</b><br>Test class: TestCases.ExamplesOfBugTest</td>
+<td></td>
+<td>3</td>
+<td>TestCases.ExamplesOfBugTest@1ff4931d</td></tr>
+<tr>
+<td title='TestCases.ExamplesOfBugTest.verifyAllBugCardsClickable()'><b>verifyAllBugCardsClickable</b><br>Test class: TestCases.ExamplesOfBugTest</td>
+<td></td>
+<td>3</td>
+<td>TestCases.ExamplesOfBugTest@1ff4931d</td></tr>
+<tr>
+<td title='TestCases.HomePageTest.testSiteBrandingLink()'><b>testSiteBrandingLink</b><br>Test class: TestCases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>TestCases.HomePageTest@682b2fa</td></tr>
+<tr>
+<td title='TestCases.TypesofBugTest.verifyAllFiveBugCategoriesDisplayed()'><b>verifyAllFiveBugCategoriesDisplayed</b><br>Test class: TestCases.TypesofBugTest</td>
+<td></td>
+<td>1</td>
+<td>TestCases.TypesofBugTest@710f4dc7</td></tr>
+<tr>
+<td title='TestCases.ReportBugsTest.verifyActualResultDropdownPresent()'><b>verifyActualResultDropdownPresent</b><br>Test class: TestCases.ReportBugsTest</td>
+<td></td>
+<td>9</td>
+<td>TestCases.ReportBugsTest@2925bf5b</td></tr>
+</table><p>
+</body>
+</html>
